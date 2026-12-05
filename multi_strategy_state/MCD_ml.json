@@ -3,10 +3,10 @@
   "strategy": "ml",
   "started_on": "2026-07-21",
   "initial_cash": 10000.0,
-  "cash": 9649.719604492188,
-  "shares": 0,
-  "last_processed_date": "2026-12-03",
-  "last_buy_price": 263.5400085449219,
+  "cash": 256.59912109375,
+  "shares": 33,
+  "last_processed_date": "2026-12-04",
+  "last_buy_price": 284.6400146484375,
   "trade_log": [
     {
       "date": "2026-08-14",
@@ -31,6 +31,12 @@
       "action": "SELL",
       "price": 261.1099853515625,
       "shares": 36
+    },
+    {
+      "date": "2026-12-04",
+      "action": "BUY",
+      "price": 284.6400146484375,
+      "shares": 33
     }
   ]
 }
