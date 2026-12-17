@@ -3,9 +3,9 @@
   "strategy": "combined",
   "started_on": "2026-07-08",
   "initial_cash": 10000.0,
-  "cash": 179.82070922851562,
-  "shares": 32,
-  "last_processed_date": "2026-12-15",
+  "cash": NaN,
+  "shares": 0,
+  "last_processed_date": "2026-12-16",
   "last_buy_price": 329.239990234375,
   "trade_log": [
     {
@@ -48,6 +48,12 @@
       "date": "2026-12-15",
       "action": "BUY",
       "price": 329.239990234375,
+      "shares": 32
+    },
+    {
+      "date": "2026-12-16",
+      "action": "SELL",
+      "price": NaN,
       "shares": 32
     }
   ]

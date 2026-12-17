@@ -3,9 +3,9 @@
   "strategy": "mean_reversion",
   "started_on": "2026-07-08",
   "initial_cash": 10000.0,
-  "cash": 10.5396728515625,
-  "shares": 30,
-  "last_processed_date": "2026-12-15",
+  "cash": NaN,
+  "shares": 0,
+  "last_processed_date": "2026-12-16",
   "last_buy_price": 341.42999267578125,
   "trade_log": [
     {
@@ -24,6 +24,12 @@
       "date": "2026-12-10",
       "action": "BUY",
       "price": 341.42999267578125,
+      "shares": 30
+    },
+    {
+      "date": "2026-12-16",
+      "action": "SELL",
+      "price": NaN,
       "shares": 30
     }
   ]
